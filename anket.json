@@ -1,0 +1,264 @@
+[
+  [
+    {"Question": "Lütfen cinsiyetinizi seçiniz", "Answer": "Kadın"},
+    {"Question": "Lütfen yaşınızı seçiniz", "Answer": "18-20"},
+    {"Question": "Boş zamanlarınızda ne yapmayı tercih edersiniz?", "Answer": "Kitap okuma"},
+    {"Question": "Favori filminiz?", "Answer": "The Duchess"}
+  ],
+  [
+    {"Question": "Cinsiyet", "Answer": "Erkek"},
+    {"Question": "Yaş", "Answer": "25-34"},
+    {"Question": "Eğitim", "Answer": "Üniversite"},
+    {"Question": "Gelir Seviyesi", "Answer": "Orta"}
+  ],
+  [
+    {"Question": "Hayatınızdan memnuniyetiniz?", "Answer": "Az"},
+    {"Question": "Stres seviyeniz?", "Answer": "Stresli"},
+    {"Question": "Motivasyon aktiviteleriniz?", "Answer": "Sosyal etkinlikler"},
+    {"Question": "Hedeflere ulaşmada zorlandığınız duygu?", "Answer": "Korku"},
+    {"Question": "Sizi motive eden şeyler?", "Answer": "Maneviyat"}
+  ],
+  [
+    {"Question": "Günlük internet kullanım süresi?", "Answer": "6-8 saat"},
+    {"Question": "En sık kullandığınız cihaz?", "Answer": "Tablet"},
+    {"Question": "Sosyal medya sıklığı?", "Answer": "Nadiren"},
+    {"Question": "Online alışveriş yapıyor musunuz?", "Answer": "Evet"},
+    {"Question": "Yeni beceri öğrenmeye açık mısınız?", "Answer": "Hayır"}
+  ],
+  [
+    {"Question": "Eğitim seviyeniz?", "Answer": "Yüksek Lisans"},
+    {"Question": "Çalışma durumunuz?", "Answer": "Tam zamanlı"},
+    {"Question": "Hangi alanlarda gelişmek istersiniz?", "Answer": "İletişim"},
+    {"Question": "Online eğitim platformlarını kullanıyor musunuz?", "Answer": "Hayır"}
+  ],
+  [
+    {"Question": "Cinsiyet", "Answer": "Erkek"},
+    {"Question": "Yaş", "Answer": "18-24"},
+    {"Question": "Boş zaman aktivitesi?", "Answer": "Spor"},
+    {"Question": "Favori film?", "Answer": "Indiana Jones"}
+  ],
+  [
+    {"Question": "Hayat memnuniyeti?", "Answer": "Memnunum"},
+    {"Question": "Stres seviyesi?", "Answer": "Az"},
+    {"Question": "Motivasyon aktiviteleri?", "Answer": "Meditasyon"},
+    {"Question": "Zorlandığınız duygu?", "Answer": "Heyecan"},
+    {"Question": "Motive eden şeyler?", "Answer": "Maddiyat"}
+  ],
+  [
+    {"Question": "Günlük internet süresi?", "Answer": "3-5 saat"},
+    {"Question": "Kullandığınız cihaz?", "Answer": "Telefon"},
+    {"Question": "Sosyal medya sıklığı?", "Answer": "Günlük"},
+    {"Question": "Online alışveriş yapıyor musunuz?", "Answer": "Evet"},
+    {"Question": "Yeni beceri öğrenmeye açık mısınız?", "Answer": "Hayır"}
+  ],
+  [
+    {"Question": "Eğitim seviyeniz?", "Answer": "Lisans"},
+    {"Question": "Çalışma durumu?", "Answer": "İş arıyor"},
+    {"Question": "Gelişmek istediğiniz alan?", "Answer": "Yazılım"},
+    {"Question": "Online eğitim platformlarını kullanıyor musunuz?", "Answer": "Hayır"}
+  ],
+  [
+    {"Question": "Cinsiyet", "Answer": "Kadın"},
+    {"Question": "Yaş", "Answer": "26-30"},
+    {"Question": "Boş zaman aktivitesi?", "Answer": "Arkadaşlarla buluşmak"},
+    {"Question": "Favori film?", "Answer": "Paranormal Activity"}
+  ],
+  [
+    {"Question": "Cinsiyet", "Answer": "Kadın"},
+    {"Question": "Yaş", "Answer": "35-44"},
+    {"Question": "Eğitim", "Answer": "Üniversite"},
+    {"Question": "Gelir Seviyesi", "Answer": "Yüksek"}
+  ],
+  [
+    {"Question": "Hayat memnuniyeti?", "Answer": "Çok"},
+    {"Question": "Stres seviyesi?", "Answer": "Stresli"},
+    {"Question": "Motivasyon aktiviteleri?", "Answer": "Spor"},
+    {"Question": "Zorlandığınız duygu?", "Answer": "Kaygılanma"},
+    {"Question": "Motive eden şeyler?", "Answer": "Maddiyat"}
+  ],
+  [
+    {"Question": "Günlük internet süresi?", "Answer": "0-2 saat"},
+    {"Question": "Kullandığınız cihaz?", "Answer": "Laptop"},
+    {"Question": "Sosyal medya sıklığı?", "Answer": "Çok sık"},
+    {"Question": "Online alışveriş yapıyor musunuz?", "Answer": "Hayır"},
+    {"Question": "Yeni beceri öğrenmeye açık mısınız?", "Answer": "Evet"}
+  ],
+  [
+    {"Question": "Eğitim seviyeniz?", "Answer": "Doktora"},
+    {"Question": "Çalışma durumu?", "Answer": "Tam zamanlı"},
+    {"Question": "Gelişmek istediğiniz alan?", "Answer": "Liderlik"},
+    {"Question": "Online eğitim platformlarını kullanıyor musunuz?", "Answer": "Hayır"}
+  ],
+  [
+    {"Question": "Cinsiyet", "Answer": "Erkek"},
+    {"Question": "Yaş", "Answer": "30+"},
+    {"Question": "Boş zaman aktivitesi?", "Answer": "Arkadaşlarla buluşmak"},
+    {"Question": "Favori film?", "Answer": "The Duchess"}
+  ],
+  [
+    {"Question": "Cinsiyet", "Answer": "Kadın"},
+    {"Question": "Yaş", "Answer": "21-25"},
+    {"Question": "Eğitim", "Answer": "Üniversite"},
+    {"Question": "Gelir Seviyesi", "Answer": "Orta"}
+  ],
+  [
+    {"Question": "Hayat memnuniyeti?", "Answer": "Az"},
+    {"Question": "Stres seviyesi?", "Answer": "Çok"},
+    {"Question": "Motivasyon aktiviteleri?", "Answer": "Sosyal etkinlikler"},
+    {"Question": "Zorlandığınız duygu?", "Answer": "Kaygılanma"},
+    {"Question": "Motive eden şeyler?", "Answer": "Maddiyat"}
+  ],
+  [
+    {"Question": "Günlük internet süresi?", "Answer": "9+ saat"},
+    {"Question": "Kullandığınız cihaz?", "Answer": "Telefon"},
+    {"Question": "Sosyal medya sıklığı?", "Answer": "Çok sık"},
+    {"Question": "Online alışveriş yapıyor musunuz?", "Answer": "Hayır"},
+    {"Question": "Yeni beceri öğrenmeye açık mısınız?", "Answer": "Hayır"}
+  ],
+  [
+    {"Question": "Eğitim seviyeniz?", "Answer": "Lise"},
+    {"Question": "Çalışma durumu?", "Answer": "Çalışmıyor"},
+    {"Question": "Gelişmek istediğiniz alan?", "Answer": "İletişim"},
+    {"Question": "Online eğitim platformlarını kullanıyor musunuz?", "Answer": "Hayır"}
+  ],
+  [
+    {"Question": "Cinsiyet", "Answer": "Kadın"},
+    {"Question": "Yaş", "Answer": "15-17"},
+    {"Question": "Boş zaman aktivitesi?", "Answer": "Sinema"},
+    {"Question": "Favori film?", "Answer": "Paranormal Activity"}
+  ],
+  [
+    {"Question": "Cinsiyet", "Answer": "Erkek"},
+    {"Question": "Yaş", "Answer": "18-24"},
+    {"Question": "Boş zaman aktivitesi?", "Answer": "Spor"},
+    {"Question": "Favori film?", "Answer": "Inception"}
+  ],
+  [
+    {"Question": "Hayat memnuniyeti?", "Answer": "Orta"},
+    {"Question": "Stres seviyesi?", "Answer": "Orta"},
+    {"Question": "Motivasyon aktiviteleri?", "Answer": "Kitap okuma"},
+    {"Question": "Zorlandığınız duygu?", "Answer": "Üzüntü"},
+    {"Question": "Motive eden şeyler?", "Answer": "Başarı"}
+  ],
+  [
+    {"Question": "Günlük internet süresi?", "Answer": "3-5 saat"},
+    {"Question": "Kullandığınız cihaz?", "Answer": "Tablet"},
+    {"Question": "Sosyal medya sıklığı?", "Answer": "Bazen"},
+    {"Question": "Online alışveriş yapıyor musunuz?", "Answer": "Hayır"},
+    {"Question": "Yeni beceri öğrenmeye açık mısınız?", "Answer": "Evet"}
+  ],
+  [
+    {"Question": "Eğitim seviyeniz?", "Answer": "Lisans"},
+    {"Question": "Çalışma durumu?", "Answer": "Tam zamanlı"},
+    {"Question": "Gelişmek istediğiniz alan?", "Answer": "Yazılım"},
+    {"Question": "Online eğitim platformlarını kullanıyor musunuz?", "Answer": "Evet"}
+  ],
+  [
+    {"Question": "Cinsiyet", "Answer": "Kadın"},
+    {"Question": "Yaş", "Answer": "26-30"},
+    {"Question": "Boş zaman aktivitesi?", "Answer": "Müzik dinleme"},
+    {"Question": "Favori film?", "Answer": "Titanic"}
+  ],
+  [
+    {"Question": "Cinsiyet", "Answer": "Erkek"},
+    {"Question": "Yaş", "Answer": "31-40"},
+    {"Question": "Boş zaman aktivitesi?", "Answer": "Yüzme"},
+    {"Question": "Favori film?", "Answer": "The Matrix"}
+  ],
+  [
+    {"Question": "Hayat memnuniyeti?", "Answer": "Çok"},
+    {"Question": "Stres seviyesi?", "Answer": "Az"},
+    {"Question": "Motivasyon aktiviteleri?", "Answer": "Spor"},
+    {"Question": "Zorlandığınız duygu?", "Answer": "Heyecan"},
+    {"Question": "Motive eden şeyler?", "Answer": "Başarı"}
+  ],
+  [
+    {"Question": "Günlük internet süresi?", "Answer": "6-8 saat"},
+    {"Question": "Kullandığınız cihaz?", "Answer": "Laptop"},
+    {"Question": "Sosyal medya sıklığı?", "Answer": "Sıklıkla"},
+    {"Question": "Online alışveriş yapıyor musunuz?", "Answer": "Evet"},
+    {"Question": "Yeni beceri öğrenmeye açık mısınız?", "Answer": "Evet"}
+  ],
+  [
+    {"Question": "Eğitim seviyeniz?", "Answer": "Yüksek Lisans"},
+    {"Question": "Çalışma durumu?", "Answer": "Tam zamanlı"},
+    {"Question": "Gelişmek istediğiniz alan?", "Answer": "Liderlik"},
+    {"Question": "Online eğitim platformlarını kullanıyor musunuz?", "Answer": "Evet"}
+  ],
+  [
+    {"Question": "Cinsiyet", "Answer": "Kadın"},
+    {"Question": "Yaş", "Answer": "18-20"},
+    {"Question": "Boş zaman aktivitesi?", "Answer": "Yoga"},
+    {"Question": "Favori film?", "Answer": "Inception"}
+  ],
+  [
+    {"Question": "Cinsiyet", "Answer": "Erkek"},
+    {"Question": "Yaş", "Answer": "25-34"},
+    {"Question": "Boş zaman aktivitesi?", "Answer": "Basketbol"},
+    {"Question": "Favori film?", "Answer": "Gladiator"}
+  ],
+  [
+    {"Question": "Hayat memnuniyeti?", "Answer": "Orta"},
+    {"Question": "Stres seviyesi?", "Answer": "Orta"},
+    {"Question": "Motivasyon aktiviteleri?", "Answer": "Müzik"},
+    {"Question": "Zorlandığınız duygu?", "Answer": "Üzüntü"},
+    {"Question": "Motive eden şeyler?", "Answer": "Maneviyat"}
+  ],
+  [
+    {"Question": "Günlük internet süresi?", "Answer": "0-2 saat"},
+    {"Question": "Kullandığınız cihaz?", "Answer": "Tablet"},
+    {"Question": "Sosyal medya sıklığı?", "Answer": "Bazen"},
+    {"Question": "Online alışveriş yapıyor musunuz?", "Answer": "Hayır"},
+    {"Question": "Yeni beceri öğrenmeye açık mısınız?", "Answer": "Hayır"}
+  ],
+  [
+    {"Question": "Eğitim seviyeniz?", "Answer": "Lise"},
+    {"Question": "Çalışma durumu?", "Answer": "Çalışmıyor"},
+    {"Question": "Gelişmek istediğiniz alan?", "Answer": "İletişim"},
+    {"Question": "Online eğitim platformlarını kullanıyor musunuz?", "Answer": "Hayır"}
+  ],
+  [
+    {"Question": "Cinsiyet", "Answer": "Kadın"},
+    {"Question": "Yaş", "Answer": "31-35"},
+    {"Question": "Boş zaman aktivitesi?", "Answer": "Sinema"},
+    {"Question": "Favori film?", "Answer": "Titanic"}
+  ],
+  [
+    {"Question": "Cinsiyet", "Answer": "Erkek"},
+    {"Question": "Yaş", "Answer": "18-24"},
+    {"Question": "Boş zaman aktivitesi?", "Answer": "Spor"},
+    {"Question": "Favori film?", "Answer": "The Matrix"}
+  ],
+  [
+    {"Question": "Hayat memnuniyeti?", "Answer": "Çok"},
+    {"Question": "Stres seviyesi?", "Answer": "Az"},
+    {"Question": "Motivasyon aktiviteleri?", "Answer": "Spor"},
+    {"Question": "Zorlandığınız duygu?", "Answer": "Heyecan"},
+    {"Question": "Motive eden şeyler?", "Answer": "Başarı"}
+  ],
+  [
+    {"Question": "Günlük internet süresi?", "Answer": "6-8 saat"},
+    {"Question": "Kullandığınız cihaz?", "Answer": "Laptop"},
+    {"Question": "Sosyal medya sıklığı?", "Answer": "Sıklıkla"},
+    {"Question": "Online alışveriş yapıyor musunuz?", "Answer": "Evet"},
+    {"Question": "Yeni beceri öğrenmeye açık mısınız?", "Answer": "Evet"}
+  ],
+  [
+    {"Question": "Eğitim seviyeniz?", "Answer": "Yüksek Lisans"},
+    {"Question": "Çalışma durumu?", "Answer": "Tam zamanlı"},
+    {"Question": "Gelişmek istediğiniz alan?", "Answer": "Liderlik"},
+    {"Question": "Online eğitim platformlarını kullanıyor musunuz?", "Answer": "Evet"}
+  ],
+  [
+    {"Question": "Cinsiyet", "Answer": "Kadın"},
+    {"Question": "Yaş", "Answer": "18-20"},
+    {"Question": "Boş zaman aktivitesi?", "Answer": "Yoga"},
+    {"Question": "Favori film?", "Answer": "Inception"}
+  ],
+  [
+    {"Question": "Cinsiyet", "Answer": "Erkek"},
+    {"Question": "Yaş", "Answer": "25-34"},
+    {"Question": "Boş zaman aktivitesi?", "Answer": "Basketbol"},
+    {"Question": "Favori film?", "Answer": "Gladiator"}
+  ]
+]
